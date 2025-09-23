@@ -3,6 +3,7 @@ body{
     font-weight: bold;
     background-image: url(images.jpg);
     background-size: cover;
+    background-repeat: no-repeat;
 }
 h1{
     font-family: corble;
@@ -85,11 +86,14 @@ h1{
 @media (max-width: 768px) {
     h1 {
         font-size: 28px;
+        
     }
     .container {
-        width: auto;
-        height: auto;
+        width: 180px;
+        height: 150px;
         padding: 40px;
+        margin-top: -3px;
+        background-image: none;
     }
     .col {
         height: 55px;
